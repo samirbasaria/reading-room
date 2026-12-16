@@ -152,6 +152,231 @@
         ]
       ]
     ]
+  },
+  {
+    "id": "unreasonable-hospitality",
+    "title": "Unreasonable Hospitality",
+    "subtitle": "The Remarkable Power of Giving People More Than They Expect",
+    "author": "Will Guidara",
+    "year": 2022,
+    "category": "Business & leadership",
+    "thesis": "Technical excellence earns trust; thoughtful, personalized generosity turns an ordinary transaction into a meaningful human experience.",
+    "summary": [
+      "Will Guidara draws on his career in restaurants, especially the transformation of Eleven Madison Park with chef Daniel Humm into the restaurant ranked first on The World’s 50 Best Restaurants list in 2017. His central distinction is between delivering a product competently and making the person receiving it feel genuinely cared for. Hospitality, in this sense, is relevant far beyond restaurants.",
+      "The book connects that ambition to the daily work of leading people: hiring for values, developing talent, establishing clear standards, building trust across departments and giving employees the discretion to respond to individual needs. Operational discipline and creative generosity can reinforce each other rather than compete.",
+      "For a reader outside hospitality, the challenge is to redesign everyday interactions around the recipient’s experience. The most meaningful gesture may cost very little; listening carefully and following through often matter more than elaborate gifts. Apply the philosophy sustainably, with respect for budgets, employee capacity, privacy and professional boundaries."
+    ],
+    "parts": [
+      [
+        "01 · Hospitality as an economic advantage",
+        "Distinguishes competent service from the emotional value created by making people feel welcome."
+      ],
+      [
+        "02 · Creating memorable experiences",
+        "Explores how personal experiences helped shape Guidara’s understanding of care."
+      ],
+      [
+        "03 · Acting with intention",
+        "Examines the importance of purposeful decisions and attention to the people doing the work."
+      ],
+      [
+        "04 · Learning enlightened hospitality",
+        "Considers the influence of Danny Meyer’s people-centered approach to restaurant leadership."
+      ],
+      [
+        "05 · Balancing operations and business controls",
+        "Brings financial discipline and frontline flexibility together through the 95/5 idea."
+      ],
+      [
+        "06 · Building a genuine partnership",
+        "Explores the relationship between dining-room leadership and the kitchen."
+      ],
+      [
+        "07 · Clarifying expectations",
+        "Focuses on trust, consistent standards, feedback and learning what motivates employees."
+      ],
+      [
+        "08 · Rethinking rules and hiring",
+        "Challenges inherited practices and considers how hiring decisions shape culture."
+      ],
+      [
+        "09 · Finding purpose in the work",
+        "Explores a shared mission that makes high standards and generous care complementary goals."
+      ],
+      [
+        "10 · Creating collaboration",
+        "Examines how responsibility, learning and employee ideas can strengthen a team."
+      ],
+      [
+        "11 · Pursuing excellence",
+        "Considers how incremental improvements and follow-through make quality more reliable."
+      ],
+      [
+        "12 · Navigating relationships",
+        "Addresses disagreements, communication and the difficulty of delivering constructive criticism."
+      ],
+      [
+        "13 · Using recognition well",
+        "Explores how appreciation can strengthen the motivation and confidence of a team."
+      ],
+      [
+        "14 · Regaining balance",
+        "Recognizes the personal and organizational costs of an unsustainable pursuit of excellence."
+      ],
+      [
+        "15 · Responding proactively to adversity",
+        "Considers how setbacks can prompt creative improvements instead of purely defensive decisions."
+      ],
+      [
+        "16 · Establishing trust before informality",
+        "Examines why genuine warmth depends on credibility and sensitivity to each guest."
+      ],
+      [
+        "17 · Raising the hospitality ambition",
+        "Explores a shift toward an experience designed around how guests feel, not just what they receive."
+      ],
+      [
+        "18 · Personalizing hospitality in the moment",
+        "The famous New York hot dog gesture illustrates how listening can turn an overlooked wish into a lasting memory."
+      ],
+      [
+        "19 · Expanding without losing culture",
+        "Examines the challenges of growth and transferring shared values to a larger organization."
+      ],
+      [
+        "20 · Returning to fundamentals",
+        "Revisits attention, trust and care as the foundations of extraordinary hospitality."
+      ],
+      [
+        "Epilogue · Reflecting on the journey",
+        "Closes the narrative with the restaurant’s achievement of its long-held ambition."
+      ]
+    ],
+    "lessons": [
+      [
+        "Make people feel seen, not merely served",
+        "An accurate deliverable or completed task meets the stated requirement. A thoughtful interaction can also reduce uncertainty, preserve dignity or create a sense of belonging.",
+        "Consulting: Instead of emailing a finished financial model and moving on, include a short explanation of the three decisions it supports and offer a walkthrough for the client who will inherit it."
+      ],
+      [
+        "Listen for the need behind the request",
+        "People often reveal what matters to them indirectly. Pay attention to volunteered details rather than assuming everyone wants the same experience.",
+        "At a dinner party, a friend mentions they have missed a favorite childhood dessert. Remember the detail and, if dietary needs permit, serve it at a future gathering."
+      ],
+      [
+        "Use the 95/5 rule thoughtfully",
+        "Guidara’s 95/5 principle combines rigorous management of most resources with room for a smaller amount of discretionary generosity. It is a philosophy, not a universal accounting formula or a reason to breach controls.",
+        "A team with a $1,000 approved engagement budget might allocate $950 to planned activities and reserve $50 for a timely, policy-compliant gesture that responds to a specific need."
+      ],
+      [
+        "Care for employees as seriously as customers",
+        "People cannot consistently offer warmth and attention if their workplace routinely leaves them unsupported. Invest in the conditions that make generous service possible.",
+        "During month-end close, a manager rearranges coverage for an overloaded analyst and protects a recovery day after the deadline, rather than praising repeated late nights."
+      ],
+      [
+        "Empower judgment within boundaries",
+        "Give people enough authority to solve problems near their source while making limits and escalation paths clear.",
+        "A support team lets staff waive a modest fee for a documented service error within an approved threshold, without making the customer wait for multiple approvals."
+      ],
+      [
+        "Make feedback a form of investment",
+        "Specific, timely feedback gives people a fair chance to develop. Address the behavior and its effect rather than attacking someone’s character.",
+        "After an unclear presentation, privately show the associate where the audience lost the thread, help revise one slide, and recognize the improvement at the next meeting if they are comfortable with public praise."
+      ],
+      [
+        "Build excellence through small details",
+        "Reliable fundamentals create the capacity for exceptional moments. Improving recurring friction can have more impact than an occasional grand gesture.",
+        "For a recurring FP&A reporting cycle, standardize file names, automate reconciliation checks and add a one-page handoff guide so the next reviewer can work confidently."
+      ],
+      [
+        "Prefer thoughtfulness over extravagance",
+        "A meaningful surprise reflects the recipient’s needs and preferences. Spending more does not necessarily make a gesture more personal.",
+        "When a neighbor returns from a long trip, offer to pick up groceries or bring a meal they can eat, rather than buying an expensive gift they may not need."
+      ],
+      [
+        "Create ownership rather than dependence",
+        "Shared responsibility helps people build skills and contribute ideas. Delegation works best with coaching, resources and an appropriate degree of autonomy.",
+        "Invite a junior colleague who enjoys Excel automation to lead a small reporting improvement, give them time and mentorship, and let them present the outcome to the team."
+      ],
+      [
+        "Make generosity sustainable",
+        "Treat extraordinary care as a practice supported by good systems and realistic workloads, not a demand for constant self-sacrifice. Sometimes the most caring response is an honest limit.",
+        "A project lead declines an unrealistic overnight request, explains the trade-off, and offers a reliable next-day delivery plus an interim answer to the most urgent question."
+      ]
+    ],
+    "topics": [
+      [
+        "Service vs. hospitality",
+        [
+          "When have you received technically excellent service that still felt impersonal?",
+          "What makes you feel genuinely welcomed rather than simply accommodated?",
+          "What is the difference between meeting expectations and earning someone’s trust?",
+          "In a profession that does not serve traditional customers, who are the recipients of your hospitality?"
+        ]
+      ],
+      [
+        "Listening & personalization",
+        [
+          "What small, inexpensive gesture has stayed with you longer than an expensive gift?",
+          "How can you become better at noticing an unspoken need without making assumptions?",
+          "When might a surprise feel intrusive rather than thoughtful, and how could you avoid that?",
+          "If you could improve one moment in a guest’s or client’s experience, which would it be and why?"
+        ]
+      ],
+      [
+        "Financial discipline & the 95/5 rule",
+        [
+          "What is your reaction to deliberately reserving resources for gestures that are difficult to quantify?",
+          "How could a business evaluate whether a hospitality initiative is worthwhile without reducing every interaction to ROI?",
+          "Where could your organization reduce low-value spending to make room for more meaningful experiences?",
+          "What budget limits, approval rules or ethical safeguards would you establish before empowering employees to spend?"
+        ]
+      ],
+      [
+        "Leadership & team culture",
+        [
+          "What qualities in a manager make you more inclined to care about the quality of your work?",
+          "Do employees in your organization receive the same consideration that customers receive?",
+          "What habits or rituals could reinforce a culture of generosity without becoming performative?",
+          "How should a leader respond when an employee’s sincere attempt to help does not work?"
+        ]
+      ],
+      [
+        "Feedback, trust & accountability",
+        [
+          "What is an example of feedback that made you feel supported rather than diminished?",
+          "How can a leader remain warm while holding people to demanding standards?",
+          "Where would you benefit from giving someone more authority rather than more instructions?",
+          "What happens to trust when managers praise results but overlook the sacrifices required to produce them?"
+        ]
+      ],
+      [
+        "Excellence, systems & innovation",
+        [
+          "Which recurring frustration in your work would be worth fixing before pursuing more ambitious improvements?",
+          "What rule in your organization might no longer serve its original purpose?",
+          "How can a team standardize the essentials without making every interaction feel scripted?",
+          "What should be measured to determine whether personalized service is improving the experience fairly and reliably?"
+        ]
+      ],
+      [
+        "Relationships & everyday generosity",
+        [
+          "How could the book’s philosophy change the way you host friends or family?",
+          "Who in your life regularly does unnoticed work, and how could you acknowledge it?",
+          "When has trying to solve someone’s problem been less helpful than simply listening?",
+          "How do you give generously without creating a sense of obligation or expecting something in return?"
+        ]
+      ],
+      [
+        "Boundaries, sustainability & action",
+        [
+          "Where is the line between extraordinary hospitality and an unreasonable demand on employees?",
+          "How should a business respond when someone expects special treatment at another person’s expense?",
+          "Which idea from the book would you challenge or adapt before using it in your own life?",
+          "What is one specific act of thoughtful hospitality you could practice this week, and how would you know it helped?"
+        ]
+      ]
+    ]
   }
 ]
-
